@@ -19,3 +19,8 @@ Open the bios
 cewl http://10.0.5.21/bios/pippin/ -d 1 | grep `[A-Z]' > pippin.txt
 ```
 
+<img width="629" height="163" alt="{0D361648-0EA7-4FF9-A716-3A39571278E2}" src="https://github.com/user-attachments/assets/39ad9b40-2222-4951-9af1-2aa7e4607a11" />
+
+
+<img width="642" height="80" alt="{1C824174-2BB3-40A3-A2BA-53E4F5C93E81}" src="https://github.com/user-attachments/assets/3d42e524-d26f-4afc-abc7-d31768611009" />
+
