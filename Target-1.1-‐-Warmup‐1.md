@@ -18,3 +18,4 @@ Open the bios
 ```
 cewl http://10.0.5.21/bios/pippin/ -d 1 | grep `[A-Z]' > pippin.txt
 ```
+
