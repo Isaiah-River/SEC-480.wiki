@@ -26,4 +26,4 @@ After this I created a file
 
 <img width="642" height="80" alt="{1C824174-2BB3-40A3-A2BA-53E4F5C93E81}" src="https://github.com/user-attachments/assets/3d42e524-d26f-4afc-abc7-d31768611009" />
 
-<img width="553" height="50" alt="{6E7E0272-4B23-4929-AB0E-9C5FE6B0D898}" src="https://github.com/user-attachments/assets/52ca08b9-9c10-4bb9-bc76-53a560891937" />
+<img width="640" height="397" alt="{7EE0BF32-7694-48C5-B336-D5BEC2E8B306}" src="https://github.com/user-attachments/assets/04dedc64-1ac7-490f-ba42-c5e866a58da7" />
