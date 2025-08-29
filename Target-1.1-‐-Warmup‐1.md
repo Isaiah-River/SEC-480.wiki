@@ -19,6 +19,8 @@ Open the bios
 cewl http://10.0.5.21/bios/pippin/ -d 1 | grep `[A-Z]' > pippin.txt
 ```
 
+After this I created a file
+
 <img width="629" height="163" alt="{0D361648-0EA7-4FF9-A716-3A39571278E2}" src="https://github.com/user-attachments/assets/39ad9b40-2222-4951-9af1-2aa7e4607a11" />
 
 
