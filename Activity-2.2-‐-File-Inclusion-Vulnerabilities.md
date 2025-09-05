@@ -2,6 +2,10 @@
 ## Overview
 In this lab, we worked to run some exploit a web server making use of PHP functionalities
 ## Objectives
+* Display /etc/passwd using LFI vulnerability via URL manipulation
+* Use LFI to display Linux version file
+* Configure PHP to enable RFI and include remote rfi.html file
+* Create and execute rfi.php with command execution via RFI
 ## Completing the lab
 ### Part 01 - Setting up the web server
 
