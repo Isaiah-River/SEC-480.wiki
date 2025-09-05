@@ -1,3 +1,10 @@
+# Navigation
+## Overview
+In this lab, we worked to run some exploit a web server making use of PHP functionalities
+## Objectives
+## Completing the lab
+### Part 01 - Setting up the web servers
+
 ```
 mkdir file-inclusion
 cd file-inclusion
