@@ -38,5 +38,6 @@ php -S
 Navigate to `127.0.0.1:9000`, here I ensured I was able to navigate to my pages. After this, I adjusted my url to serve the page `/etc/passwd` instead, I  took a screenshot for my first deliverable:
 
 
-<img width="1285" height="633" alt="{A7C5AECA-E244-47C1-BA31-62BD7FB709DF}" src="https://github.com/user-attachments/assets/a8724e36-f7ab-4b4e-a254-6747c0e3c4ea" />
+
+<img width="1285" height="633" alt="{A7C5AECA-E244-47C1-BA31-62BD7FB709DF}" src="https://github.com/user-attachments/assets/27283c16-ae3e-43e8-b17f-e4d9e81c177a" />
 
