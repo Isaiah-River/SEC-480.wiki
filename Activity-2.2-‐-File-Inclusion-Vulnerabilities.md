@@ -32,7 +32,7 @@ Save & quit
 wget https://raw.githubusercontent.com/Isaiah-River/SEC-480/refs/heads/main/week2/file-inclusion/page1.html
 wget https://raw.githubusercontent.com/Isaiah-River/SEC-480/refs/heads/main/week2/file-inclusion/page2.html
 wget https://raw.githubusercontent.com/Isaiah-River/SEC-480/refs/heads/main/week2/file-inclusion/page3.html
-php -S
+php -S 127.0.0.1:9000
 ```
 
 Navigate to `127.0.0.1:9000`, here I ensured I was able to navigate to my pages. After this, I adjusted my url to serve the page `/etc/passwd` instead, I  took a screenshot for my first deliverable:
@@ -55,4 +55,17 @@ Here I changed the `allow_url_include` flag to on.
 
 <img  src="https://github.com/user-attachments/assets/0d72e814-9fe1-41c4-9c90-21ff7907af4b" />
 
+After this I ran the following commands:
 
+```
+python3 -m http.server 8000
+
+# Open new terminal
+php -S 127.0.0.1:9000 -c php.ini
+```
+
+I then navigated to `http://127.0.0.1:8000/rfi.html` and took a screenshot for my third deliverable:
+
+<img alt="{DC14240C-1973-4E97-8659-6C9E5C439B67}" src="https://github.com/user-attachments/assets/85298f50-ece6-40d5-84ad-9a8ccaf5f415" />
+
+After this 
