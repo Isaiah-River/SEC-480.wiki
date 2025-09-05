@@ -46,5 +46,7 @@ I then adjusted the url to server `/proc/version` instead, and took a screenshot
 
 ```
 cp page1.html rfi.html
+cp /etc/php/8.4/cli/php.ini .
+
 ```
 
