@@ -48,5 +48,11 @@ I then adjusted the url to server `/proc/version` instead, and took a screenshot
 cp page1.html rfi.html
 cp /etc/php/8.4/cli/php.ini .
 
+nano php.ini
 ```
+
+Here I changed the `allow_url_include` flag to on.
+
+<img  src="https://github.com/user-attachments/assets/0d72e814-9fe1-41c4-9c90-21ff7907af4b" />
+
 
