@@ -71,7 +71,6 @@ I then navigated to `http://127.0.0.1:8000/rfi.html` and took a screenshot for m
 After this I created a new PHP file named `rfi.php` with the following content:
 
 ```
-
 <?php
 echo "<pre>";
 $output = shell_exec('whoami 2>&1');
