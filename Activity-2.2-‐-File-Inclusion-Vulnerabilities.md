@@ -1,4 +1,8 @@
 # Navigation
+* [Overview](#overview)
+* [Objectives](#objectives)
+* [Completing the lab](#completing-the-lab)
+    * [Part 01 - Setting up the web server](#part-01---setting-up-the-web-server)
 ## Overview
 In this lab, we worked to run some exploit a web server making use of PHP functionalities
 ## Objectives
