@@ -28,4 +28,7 @@ echo "</div>";
 
 Save & quit
 
-nano page1.html
+```
+wget https://raw.githubusercontent.com/Isaiah-River/SEC-350/refs/heads/main/Assessment/nginx01/index.html
+
+```
