@@ -64,7 +64,7 @@ python3 -m http.server 8000
 php -S 127.0.0.1:9000 -c php.ini
 ```
 
-I then navigated to `http://127.0.0.1:8000/rfi.html` and took a screenshot for my third deliverable:
+I then navigated to `http://127.0.0.1:9000/index.php?page=http://127.0.0.1:8000/rfi.html` and took a screenshot for my third deliverable:
 
 <img alt="{DC14240C-1973-4E97-8659-6C9E5C439B67}" src="https://github.com/user-attachments/assets/85298f50-ece6-40d5-84ad-9a8ccaf5f415" />
 
@@ -78,3 +78,5 @@ echo htmlspecialchars($output);
 echo "</pre>";
 ?>
 ```
+
+I then 
