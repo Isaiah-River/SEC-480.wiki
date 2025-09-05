@@ -40,4 +40,7 @@ Navigate to `127.0.0.1:9000`, here I ensured I was able to navigate to my pages.
 
 <img src="https://github.com/user-attachments/assets/c11ebf24-79d4-479a-8496-ded39af97f57" />
 
-I then adjusted
+I then adjusted the url to server `/proc/version` instead, and took a screenshot for my second deliverable:
+
+<img src="https://github.com/user-attachments/assets/5c6bd369-f940-4226-8234-e7790480afb5" />
+
