@@ -44,3 +44,7 @@ I then adjusted the url to server `/proc/version` instead, and took a screenshot
 
 <img src="https://github.com/user-attachments/assets/5c6bd369-f940-4226-8234-e7790480afb5" />
 
+```
+cp page1.html rfi.html
+```
+
