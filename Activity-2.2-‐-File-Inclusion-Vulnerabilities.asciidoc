@@ -34,3 +34,9 @@ wget https://raw.githubusercontent.com/Isaiah-River/SEC-480/refs/heads/main/week
 wget https://raw.githubusercontent.com/Isaiah-River/SEC-480/refs/heads/main/week2/file-inclusion/page3.html
 php -S
 ```
+
+Navigate to `127.0.0.1:9000`, here I ensured I was able to navigate to my pages. After this, I adjusted my url to serve the page `/etc/passwd` instead, I  took a screenshot for my first deliverable:
+
+<img width="1140" height="688" alt="{0A24F742-AD64-4C58-9E36-6FED76E4FCF9}" src="https://github.com/user-attachments/assets/f0dbb114-5e1d-4d2d-9b34-efc7d7c0d1a8" />
+
+
