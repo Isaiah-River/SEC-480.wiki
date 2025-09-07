@@ -20,6 +20,4 @@ This course will be a deeper exploration of Ethical Hacking using SEC335 (Ethica
 * Attacks Against Active Directory Domain Services and Windows Domain Targets
 * Developing our own Metasploit Module to target vulnerabilities not currently supported by Metasploit
 * Tunneling and command and control from within restricted network segments
-
-## Target IP Assignments:
-## User Passwords:                    
+               
