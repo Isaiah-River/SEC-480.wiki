@@ -6,7 +6,7 @@
     * [Part 02 - Exploiting PHP](#part-02---exploiting-php)
     * [Part 03 - RFI](#part-03---rfi)
 ## Overview
-In this lab, we worked to run some exploit a web server making use of PHP functionalities
+In this lab, we explored Local File Inclusion (LFI) and Remote File Inclusion (RFI) vulnerabilities in PHP web applications. By setting up a simple PHP web server, we demonstrated how attackers can manipulate URLs to access sensitive local files such as /etc/passwd and /proc/version. We then extended the attack by enabling RFI, hosting remote files, and executing commands on the server through a malicious PHP script.
 ## Objectives
 * Display /etc/passwd using LFI vulnerability via URL manipulation
 * Use LFI to display Linux version file
