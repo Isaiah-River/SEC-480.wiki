@@ -3,6 +3,8 @@
 * [Objectives](#objectives)
 * [Completing the lab](#completing-the-lab)
     * [Part 01 - Setting up the web server](#part-01---setting-up-the-web-server)
+    * [Part 02 - Exploiting PHP](#part-02---exploiting-php)
+    * [Part 03 - RFI](#part-03---rfi)
 ## Overview
 In this lab, we worked to run some exploit a web server making use of PHP functionalities
 ## Objectives
