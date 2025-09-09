@@ -10,4 +10,5 @@ Figure 1.2: nmap Results
 
 <img width="788" height="489" alt="image" src="https://github.com/user-attachments/assets/45c496a3-03bf-4a05-8dee-3da9f22f07b2" />
 
-<img width="654" height="733" alt="image" src="https://github.com/user-attachments/assets/5f6dd180-1917-4c7c-8328-4bdcbd7cfed9" />
+
+<img width="898" height="753" alt="image" src="https://github.com/user-attachments/assets/f854664d-ecf0-46d3-8735-2055983aba79" />
