@@ -13,7 +13,8 @@ Figure 1.2: nmap Results
 
 <img width="788" height="489" alt="image" src="https://github.com/user-attachments/assets/45c496a3-03bf-4a05-8dee-3da9f22f07b2" />
 
-Figure 1.3: Nmap Vulnerabulity Scan Results
+Figure 1.3: Nmap Vulnerability Scan Results
+
 ***
 
 
