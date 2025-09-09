@@ -4,11 +4,19 @@
 
 Figure 1.1: nslookup Results
 
+***
+
 <img width="791" height="553" alt="image" src="https://github.com/user-attachments/assets/37c1851b-515a-480f-9322-a0abfad1a5f3" />
 
 Figure 1.2: nmap Results
+***
 
 <img width="788" height="489" alt="image" src="https://github.com/user-attachments/assets/45c496a3-03bf-4a05-8dee-3da9f22f07b2" />
 
+Figure 1.3: Nmap Vulnerabulity Scan Results
+***
+
 
 <img width="898" height="753" alt="image" src="https://github.com/user-attachments/assets/f854664d-ecf0-46d3-8735-2055983aba79" />
+<img width="726" height="621" alt="image" src="https://github.com/user-attachments/assets/e93419de-db42-4107-97de-f5dc7f5d9ced" />
+Figure 1.4: Dirb Scan Results
