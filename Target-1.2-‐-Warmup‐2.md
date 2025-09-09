@@ -21,3 +21,11 @@ Figure 1.3: Nmap Vulnerability Scan Results
 <img width="898" height="753" alt="image" src="https://github.com/user-attachments/assets/f854664d-ecf0-46d3-8735-2055983aba79" />
 <img width="726" height="621" alt="image" src="https://github.com/user-attachments/assets/e93419de-db42-4107-97de-f5dc7f5d9ced" />
 Figure 1.4: Dirb Scan Results
+
+
+***
+
+Figure 2.1 shows the landing page of the web application when using the IP address. However by using the paths that were found through dirb we are able to see the web applications file directory as seen in figures 2.2 and 2.3.
+
+
+<img width="980" height="770" alt="image" src="https://github.com/user-attachments/assets/fbeac715-aa8f-4de5-bfbf-626e006d8971" />
