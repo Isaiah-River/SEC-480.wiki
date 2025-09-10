@@ -32,3 +32,10 @@ Figure 2.1 shows the landing page of the web application when using the IP addre
 
 /modules/
 <img width="706" height="479" alt="image" src="https://github.com/user-attachments/assets/07ffc2bc-722b-4f63-84f2-60736fa78ae6" />
+
+
+***
+
+
+
+<img width="1278" height="230" alt="image" src="https://github.com/user-attachments/assets/4045f4ee-430b-42dd-bca5-89023311b14a" />
