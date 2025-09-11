@@ -150,3 +150,10 @@ Figure 2.1 shows the landing page of the web application when using the IP addre
 
 Find cockpit version
 <img width="1417" height="647" alt="image" src="https://github.com/user-attachments/assets/0d1ff8d7-c31d-4aee-8453-e36a7c0ff627" />
+
+
+
+<img width="1073" height="900" alt="image" src="https://github.com/user-attachments/assets/e9616ba5-3ecc-45f2-8718-4b45a967cb7e" />
+
+
+<img width="607" height="162" alt="image" src="https://github.com/user-attachments/assets/b5ea1d50-0b32-41b1-aa2a-dfb2e3b46fb0" />
