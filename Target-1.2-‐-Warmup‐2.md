@@ -181,3 +181,4 @@ Find cockpit version
 
 <img width="740" height="552" alt="image" src="https://github.com/user-attachments/assets/13ede182-de32-442f-a975-729be34f17d6" />
 
+<img width="676" height="768" alt="image" src="https://github.com/user-attachments/assets/71dbb9ae-c0be-4991-84af-8ca711b8d79e" />
