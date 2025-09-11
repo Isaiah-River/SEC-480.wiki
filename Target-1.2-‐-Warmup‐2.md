@@ -170,3 +170,9 @@ Find cockpit version
 
 
 <img width="378" height="95" alt="image" src="https://github.com/user-attachments/assets/e2974c42-443e-47ed-b545-e681c519c55d" />
+<img width="615" height="159" alt="image" src="https://github.com/user-attachments/assets/2ca870de-258b-4c1e-8175-e9f24f27b891" />
+<img width="1123" height="698" alt="image" src="https://github.com/user-attachments/assets/b760715f-c09d-4d9e-9730-7fa899469b2f" />
+<img width="784" height="78" alt="image" src="https://github.com/user-attachments/assets/8dfdc7ec-9ef4-44ea-9f9d-6ba5b914989b" />
+
+
+<img width="277" height="242" alt="image" src="https://github.com/user-attachments/assets/f0e8a25f-b85c-4691-ab3d-6cf1042db77f" />
