@@ -38,3 +38,8 @@ if(isset($_POST['search'])) {
 After this I started a web server within the folder I created my `grepper.php` file within by running the command `php -S 127.0.0.1:8000`. I then connected to my web server through the address `127.0.0.1:8000`, and tried searching for the term "strider". I took a screenshot of the results for my first deliverable.
 
 <img src="https://github.com/user-attachments/assets/6a973663-9b0a-4159-bcdf-d28da8d05294" />
+
+After this I attempted to execute a command through the my input into `grepper.php`. To do so I ran the query for `balrog; whoami; date; echo ":^)"` This first greps for passwords with balrog, but then the command is broken and the `whoami; date; echo ":^)"` commands are ran. I took a screenshot for my second deliverable:
+
+<img width="814" height="517" alt="{C636F98F-C859-44C7-8D06-F1B3D925D3DC}" src="https://github.com/user-attachments/assets/94c9e80c-cc84-4fa8-962a-8033141ac71d" />
+
