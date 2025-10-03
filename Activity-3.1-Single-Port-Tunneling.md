@@ -1,0 +1,49 @@
+# Navigation
+## Overview
+## Objectives
+## Completing the lab
+### Part 01 - Setting up the lab
+To start this lab, I went to my kali VM and I created an account and set up an environment for my partner by running the commands:
+
+```
+# Create a new user
+sudo adduser jack
+
+# Install firewalld
+sudo apt install firewalld
+
+# Enable and start the firewall
+sudo systemctl enable firewalld
+sudo systemctl start firewalld
+
+# Restart the firewall
+sudo firewall-cmd --reload
+```
+
+After doing so, I ran the following commands to remote into the account my partner set up for me, and pull my webpage:
+
+```
+# Remote into their VM
+ssh isaiah@10.0.17.87
+
+
+# Pull and unzip the webpage
+wget https://github.com/Isaiah-River/upload/raw/refs/heads/main/BensOysterShack.zip
+unzip BensOysterShack.zip
+
+# Navigate to the folder I unzipped
+cd BensOytserShack
+
+# Read the index.html file
+cat index.html
+```
+
+I took a screenshot of the output of the `index.html` file for the first part of deliverable 01:
+
+<img width="793" height="640" alt="{E966036C-3DA2-4129-9EF3-34A59A7FC49E}" src="https://github.com/user-attachments/assets/fd0a3199-7eb0-4449-aeb3-fb920a063423" />
+
+Next I started a Python web server with the command `python3 -m http.server 1234`, and then opened a new terminal tab, and attempted to curl my web server, which failed due to the firewall configuration.
+
+### Part 02 - Creating a forward tunnel
+
+With my webpage created, I 
