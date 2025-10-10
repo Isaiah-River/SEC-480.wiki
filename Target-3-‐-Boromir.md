@@ -169,21 +169,25 @@ By leveraging these vulnerabilities, complete system compromise was achievable t
 The initial system compromise required a multi-stage approach beginning with exploitation of the Rivendell firewall, followed by network pivoting to reach the internal Boromir target. The Rivendell WordPress site was accessed via web browser at `http://10.0.5.250`, revealing the "Rivendell Community News" interface (_Figure 3.1_).
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/boromir-wordpress-home" />
+<img width="1512" height="853" alt="image" src="https://github.com/user-attachments/assets/41cab200-2a4c-450e-b306-768d3b474889" />
 <br>
 <b>Figure 3.1: Rivendell Community News WordPress site</b>
 </div><br>
 
 Initial reconnaissance identified the WordPress installation was running version 5.8 with outdated plugins. Research revealed that specific plugin versions contained vulnerabilities allowing unauthorized administrative account creation without authentication.
 
-An exploit targeting the vulnerable WordPress plugin was executed to create a new administrative user account (_Figure 3.2_):
+An [exploit](https://www.exploit-db.com/exploits/50378) targeting the vulnerable WordPress plugin was executed to create a new administrative user account (_Figure 3.2_):
 
 ```bash
-python3 wordpress_plugin_exploit.py --target http://10.0.5.250 --username david --password [password]
+# Modify credentials
+nano wordpress_plugin_exploit.py
+
+# Execute exploit
+python3 wordpress_plugin_exploit.py http://10.0.5.250
 ```
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/boromir-wp-exploit" />
+<img width="729" height="1222" alt="image" src="https://github.com/user-attachments/assets/51e827b2-bedf-497e-8cbf-0e1314965c64" />
 <br>
 <b>Figure 3.2: WordPress plugin exploit creating administrative account</b>
 </div><br>
