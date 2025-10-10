@@ -192,14 +192,30 @@ python3 wordpress_plugin_exploit.py http://10.0.5.250
 <b>Figure 3.2: WordPress plugin exploit creating administrative account</b>
 </div><br>
 
-With administrative access to the WordPress backend, a malicious plugin providing web shell functionality was uploaded and activated. This shell, accessed through the WPTerm plugin interface, provided command execution capabilities on the underlying system (_Figure 3.3_).
+With administrative access to the WordPress backend, a malicious plugin providing web shell functionality was uploaded and activated. The WPTerm plugin, which provides a web-based terminal interface, was obtained and installed through the WordPress plugin installation interface (_Figure 3.3_).
+
+The installation process involved the following steps:
+
+1. Navigate to the WordPress admin panel at `http://10.0.5.250/wp-admin/`
+2. Authenticate using the previously created administrative credentials
+3. Access **Plugins → Add New → Upload Plugin**
+4. Upload the WPTerm plugin ZIP file
+5. Activate the plugin through the WordPress plugins interface
+
+Once activated, the WPTerm web shell was accessible through the WordPress admin menu under **Tools → WPTerm**. This shell, accessed through the WPTerm plugin interface, provided command execution capabilities on the underlying system (_Figure 3.3_).
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/boromir-wpterm-shell" />
+<img width="1290" height="798" alt="image" src="https://github.com/user-attachments/assets/1487335e-6251-4ced-8b5a-7d6877cea962" />
 <br>
 <b>Figure 3.3: WPTerm web shell interface providing command execution</b>
 </div><br>
 
+Through the web shell, the file system was enumerated to locate sensitive configuration files. Commands were executed to explore the WordPress installation directory and examine the `wp-config.php` file (_Figure 3.4_):
+
+```bash
+pwd
+ls -la
+cat wp-config.php
 Through the web shell, sensitive files were enumerated, revealing WordPress database configuration containing credentials. The `wp-config.php` file exposed database credentials and importantly, revealed that the user `elrond` had SSH access to the system with credentials that matched the database password.
 
 Using the harvested credentials, SSH access was established to the Rivendell system (_Figure 3.4_):
