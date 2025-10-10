@@ -216,6 +216,8 @@ Through the web shell, the file system was enumerated to locate sensitive config
 pwd
 ls -la
 cat wp-config.php
+```
+
 Through the web shell, sensitive files were enumerated, revealing WordPress database configuration containing credentials. The `wp-config.php` file exposed database credentials and importantly, revealed that the user `elrond` had SSH access to the system with credentials that matched the database password.
 
 Using the harvested credentials, SSH access was established to the Rivendell system (_Figure 3.4_):
@@ -225,7 +227,7 @@ ssh elrond@10.0.5.250
 ```
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/boromir-ssh-elrond" />
+<img width="1468" height="836" alt="image" src="https://github.com/user-attachments/assets/5b55e4c6-4361-456a-ab90-c001fdd67ff0" />
 <br>
 <b>Figure 3.4: SSH access established as elrond user</b>
 </div><br>
