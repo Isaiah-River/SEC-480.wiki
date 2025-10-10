@@ -57,3 +57,59 @@ With my webpage created, I went to create a forward tunnel. To do so, I ran the 
 <img width="605" height="320" alt="image" src="https://github.com/user-attachments/assets/d2d5c5d4-c20c-4e06-a6f8-3b7075cb16fa" />
 
 
+### Part 04 - Creating a throwaway user
+
+Next up, I created a limited user on my VM by running the following commands:
+
+```
+# Swap to sudo
+sudo su
+
+# Create user
+useradd -m -s /usr/bin/bash throwaway
+
+# Set password
+passwd throwaway
+```
+
+### Part 05 - Creating a keypair on the target
+
+Next I had to create a keypair on the target, to do so I went to my target box, and ran the following commmands:
+
+```
+# Create and navigate to throwaway directory
+mkdir throwaway
+cd throwaway
+
+# Generate an SSH key
+ssh-keygen -N "" -C throwaway -f throwaway
+
+# Read the SSH key
+cat throwaway.pub
+```
+
+Here I copied the public key to transfer it to my authorized keys.
+
+### Transferring throwaway.pub
+
+For this next part, I went back to my local box, and I ran the following commands to add my `throwaway.pub` SSH key to my authorized keys:
+
+```
+# Go to the throwaway user, and navigate home
+su throwaway
+cd ~
+
+# Create and navigate to the .ssh folder
+mkdir .ssh
+cd .ssh
+
+# Create the authorized keys file 
+nano authorized_keys
+# Make sure to paste in the public key from earlier.
+# Ensure the authorized_keys file looks correct
+cat authorized_keys
+
+# Change the necessary permissions 
+chmod 700 .
+chmod 600 authorized_keys
+```
