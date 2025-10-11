@@ -324,7 +324,7 @@ The privilege escalation was successful, indicating a critical misconfiguration 
 
 ## Capturing User Flags
 
-With root privileges obtained through password reuse exploitation, system flags were accessible throughout the file system. User flag capture was achieved using standard file system navigation. The user-level flag was located in the boromir user's home directory (_Figure 5.2_):
+With root privileges obtained through password reuse exploitation, system flags were accessible throughout the file system. User flag capture was achieved by navigating to the boromir user's home directory. Root flag capture followed similar procedure, navigating to the root home directory (_Figure 5.1_):
 
 ```bash
 # Capture user-flag
@@ -340,6 +340,7 @@ cat root-flag.txt
 ```
 
 **User Flag**: `138de8b8-727b-4d84-b617-9db92fe37574`
+
 **Root Flag**: `b5856d7f-17c4-4501-b343-fa58aa4ffc10`
 
 <div align="center">
@@ -348,7 +349,7 @@ cat root-flag.txt
 <b>Figure 5.1: User and root flag capture</b>
 </div><br>
 
-Root flag capture followed standard privilege escalation flag retrieval procedures. Navigation to the root home directory and file enumeration revealed the system's root flag (_Figure 5.3_):
+
 
 ## Clean Up
 
