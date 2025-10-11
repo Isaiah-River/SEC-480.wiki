@@ -246,6 +246,20 @@ With the proxy established, the internal Boromir web server at `10.0.6.51` becam
 <b>Figure 3.5: Dynamic SSH tunnel configuration for network pivoting</b>
 </div><br>
 
+Upon exploring the websvn web portal, it showed a version of `2.6.0`. This indicated that the target was vulnerable to a remote code [exploitation](https://www.exploit-db.com/exploits/50042). 
+```bash
+# Terminal 1:
+# Open a netcat listener
+nc -nvlp 4444
+
+# Terminal 2:
+# Change the IP address 
+nano remote_code_execution.py
+
+# Run the exploit against websvn
+python3 remote_code_execution.py http://localhost:4321/websvn
+```
+
 ## Privilege Escalation
 
 With initial access established through the WebSVN exploit, privilege escalation was required to achieve root access on the Boromir system. System enumeration focused on identifying misconfigurations and credential storage locations.
@@ -253,7 +267,7 @@ With initial access established through the WebSVN exploit, privilege escalation
 Exploration of the `/etc` directory revealed numerous configuration files. Of particular interest was the `svn-auth-accounts` file, which contained authentication credentials for the subversion system (_Figure 4.1_).
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/boromir-svn-auth-file" />
+<img width="441" height="189" alt="image" src="https://github.com/user-attachments/assets/c75b3622-f265-4637-920f-fa9db866abc4" />
 <br>
 <b>Figure 4.1: Discovery of svn-auth-accounts file containing password hash</b>
 </div><br>
@@ -279,16 +293,16 @@ hashcat -m 1600 boromir.txt /usr/share/wordlists/rockyou.txt.gz
 <b>Figure 4.2: Hashcat password cracking process</b>
 </div><br>
 
-The password was successfully cracked within minutes, revealing the plaintext credential: `boromir1984`
+After a bit, the password was successfully cracked, revealing the plaintext credential: `boromir1984`
 
-With the cracked password, an SSH connection was established to the Boromir system using the legitimate `boromir` user account (_Figure 4.3_):
+With the cracked password, an SSH connection was established to the `elrond` account on the Rivendell, and then another SSH connection was established to the Boromir system using the legitimate `boromir` user account (_Figure 4.3_):
 
 ```bash
 ssh boromir@10.0.6.51
 ```
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/boromir-ssh-login" />
+<img width="1144" height="685" alt="image" src="https://github.com/user-attachments/assets/b35ffbf2-66b6-47ac-ae2e-a34ab0b3fad9" />
 <br>
 <b>Figure 4.3: SSH authentication as boromir user</b>
 </div><br>
@@ -301,59 +315,40 @@ su root
 ```
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/boromir-su-root" />
+<img width="324" height="108" alt="image" src="https://github.com/user-attachments/assets/625cfcf1-3131-4e47-93da-e399d7468714" />
 <br>
 <b>Figure 4.4: Successful privilege escalation to root access</b>
 </div><br>
 
-The privilege escalation was immediately successful, indicating a critical misconfiguration where the root account used the same password as the boromir user account. This represents a severe security vulnerability as it completely negates any privilege separation controls.
-
-With root access obtained, the `whoami` command confirmed administrative privileges, and full system access was achieved.
+The privilege escalation was successful, indicating a critical misconfiguration with privilege separation controls. With root access obtained, the `whoami` command confirmed administrative privileges, and full system access was achieved.
 
 ## Capturing User Flags
 
-With root privileges obtained through password reuse exploitation, system flags were accessible throughout the file system. The elevated shell provided full administrative access to the Ubuntu system running on Boromir (_Figure 5.1_).
-
-<div align="center">
-<img src="https://github.com/user-attachments/assets/boromir-root-shell" />
-<br>
-<b>Figure 5.1: Root shell access confirmation</b>
-</div><br>
-
-User flag capture was achieved using standard file system navigation. The user-level flag was located in the boromir user's home directory (_Figure 5.2_):
+With root privileges obtained through password reuse exploitation, system flags were accessible throughout the file system. User flag capture was achieved using standard file system navigation. The user-level flag was located in the boromir user's home directory (_Figure 5.2_):
 
 ```bash
+# Capture user-flag
 whoami
 cd /home/boromir
 ls -la
 cat user-flag.txt
-```
 
-**User Flag**: `138de8b8-727b-4d84-b617-9db92fe37574`
-
-<div align="center">
-<img src="https://github.com/user-attachments/assets/boromir-user-flag" />
-<br>
-<b>Figure 5.2: User flag capture</b>
-</div><br>
-
-Root flag capture followed standard privilege escalation flag retrieval procedures. Navigation to the root home directory and file enumeration revealed the system's root flag (_Figure 5.3_):
-
-```bash
+# Capture root-flag
 cd /root
 ls -la
 cat root-flag.txt
 ```
 
+**User Flag**: `138de8b8-727b-4d84-b617-9db92fe37574`
 **Root Flag**: `b5856d7f-17c4-4501-b343-fa58aa4ffc10`
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/boromir-root-flag" />
+<img width="397" height="230" alt="image" src="https://github.com/user-attachments/assets/2be04a21-c471-4ca8-8331-9a826889239d" />
 <br>
-<b>Figure 5.3: Root flag capture</b>
+<b>Figure 5.1: User and root flag capture</b>
 </div><br>
 
-Additional reconnaissance of the root directory revealed configuration files including `anaconda-ks.cfg` and `root-flag.txt`, confirming complete administrative access to all system resources.
+Root flag capture followed standard privilege escalation flag retrieval procedures. Navigation to the root home directory and file enumeration revealed the system's root flag (_Figure 5.3_):
 
 ## Clean Up
 
@@ -365,7 +360,5 @@ Following completion of the penetration test, all traces of compromise were remo
 * The unauthorized administrative WordPress account was documented for client remediation
 * Modified system passwords were documented for client password reset procedures
 * No persistent backdoors or unauthorized access methods were left on either system
-* All testing tools and payloads were removed from the attacking machine's session logs
-* Network configurations were restored to pre-testing state
 
-Both target systems were left in a state requiring only account cleanup and password reset by system administrators to restore normal secure operations. The client was provided with a complete list of created accounts, modified configurations, and recommended remediation steps.
+Both target systems were left in a state requiring only account cleanup and password reset by system administrators to restore normal secure operations. 
