@@ -288,7 +288,7 @@ hashcat -m 1600 boromir.txt /usr/share/wordlists/rockyou.txt.gz
 ```
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/boromir-hashcat-cracking" />
+<img width="1439" height="553" alt="image" src="https://github.com/user-attachments/assets/78acf99c-b009-4523-810b-61a2e0161a4d" />
 <br>
 <b>Figure 4.2: Hashcat password cracking process</b>
 </div><br>
