@@ -235,7 +235,7 @@ ssh elrond@10.0.5.250
 From the compromised Rivendell system, network pivoting was required to access the internal Boromir target. A dynamic SSH tunnel was established to route traffic through the Rivendell system (_Figure 3.5_):
 
 ```bash
-ssh -D 8080 elrond@10.0.5.250
+ssh -L 4321:10.0.6.51:80 elrond@10.0.5.250
 ```
 
 <div align="center">
@@ -244,7 +244,7 @@ ssh -D 8080 elrond@10.0.5.250
 <b>Figure 3.5: Dynamic SSH tunnel configuration for network pivoting</b>
 </div><br>
 
-With the proxy established, the internal Boromir web server at `10.0.6.51` became accessible. Initial reconnaissance through the proxy revealed a directory listing at `http://localhost:8080` when configured through the SOCKS proxy (_Figure 3.6_).
+With the proxy established, the internal Boromir web server at `10.0.6.51` became accessible. Initial reconnaissance through the proxy revealed a directory listing at `http://localhost:4321` when configured through the SOCKS proxy (_Figure 3.6_).
 
 <div align="center">
 <img src="https://github.com/user-attachments/assets/boromir-web-index" />
