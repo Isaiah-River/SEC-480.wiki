@@ -232,59 +232,19 @@ ssh elrond@10.0.5.250
 <b>Figure 3.4: SSH access established as elrond user</b>
 </div><br>
 
-From the compromised Rivendell system, network pivoting was required to access the internal Boromir target. A dynamic SSH tunnel was established to route traffic through the Rivendell system (_Figure 3.5_):
+From the compromised Rivendell system, network pivoting was required to access the internal Boromir target. A dynamic SSH tunnel was established to route traffic through the Rivendell system. 
 
 ```bash
 ssh -L 4321:10.0.6.51:80 elrond@10.0.5.250
 ```
 
+With the proxy established, the internal Boromir web server at `10.0.6.51` became accessible. Initial reconnaissance through the proxy revealed a directory listing at `http://localhost:4321` (_Figure 3.5_):
+
 <div align="center">
-<img src="https://github.com/user-attachments/assets/boromir-ssh-tunnel" />
+<img width="1209" height="893" alt="image" src="https://github.com/user-attachments/assets/4ce24fbd-0413-43ce-ba72-ec33dd646194" />
 <br>
 <b>Figure 3.5: Dynamic SSH tunnel configuration for network pivoting</b>
 </div><br>
-
-With the proxy established, the internal Boromir web server at `10.0.6.51` became accessible. Initial reconnaissance through the proxy revealed a directory listing at `http://localhost:4321` when configured through the SOCKS proxy (_Figure 3.6_).
-
-<div align="center">
-<img src="https://github.com/user-attachments/assets/boromir-web-index" />
-<br>
-<b>Figure 3.6: Boromir web server directory listing accessed through SSH tunnel</b>
-</div><br>
-
-Navigation to the `websvn` directory revealed a WebSVN installation, which is a web-based subversion repository viewer. Research identified that the installed WebSVN version contained a critical remote code execution vulnerability allowing arbitrary command injection through crafted repository requests.
-
-To exploit the WebSVN vulnerability, a malicious Python script was hosted on the attacking machine containing a reverse shell payload. The WebSVN interface was manipulated to fetch and execute this payload (_Figure 3.7_):
-
-```bash
-# Start Python HTTP server on attacking machine
-python3 -m http.server 8000
-
-# Craft malicious WebSVN request
-curl -x socks5://localhost:8080 "http://10.0.6.51:8080/websvn/[exploit_path]"
-```
-
-<div align="center">
-<img src="https://github.com/user-attachments/assets/boromir-websvn-exploit" />
-<br>
-<b>Figure 3.7: WebSVN exploitation delivering reverse shell payload</b>
-</div><br>
-
-A `netcat` listener was configured to receive the reverse shell connection:
-
-```bash
-nc -nlvp 4444
-```
-
-Upon executing the modified WebSVN request, a reverse shell connection was successfully established, providing command-line access to the Boromir system with `bash-4.2$` shell privileges (_Figure 3.8_).
-
-<div align="center">
-<img src="https://github.com/user-attachments/assets/boromir-reverse-shell" />
-<br>
-<b>Figure 3.8: Successful reverse shell establishment on Boromir target</b>
-</div><br>
-
-Initial system enumeration revealed the shell was running with limited user privileges. Further reconnaissance was required to identify privilege escalation vectors.
 
 ## Privilege Escalation
 
