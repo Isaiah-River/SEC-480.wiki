@@ -84,7 +84,7 @@ Based on the findings of this vulnerability assessment, the following recommenda
 The enumeration phase began by establishing access to the Rivendell network through the compromised gateway fw-rivendell.shire.org using credentials obtained from previous assessments (_Figure 1.1_).
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/figure-1-1-pivot" />
+<img width="697" height="518" alt="image" src="https://github.com/user-attachments/assets/f6cd012d-5585-457c-92e0-f5e59b86939b" />
 <br>
 <b>Figure 1.1: SSH connection to fw-rivendell gateway</b> 
 </div><br>
@@ -96,7 +96,7 @@ nc -zv 10.0.6.52 1-65535 2>&1 | grep succeeded
 ```
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/figure-1-2-nc-scan" />
+<img width="674" height="78" alt="image" src="https://github.com/user-attachments/assets/ee1589de-9f5c-46af-acff-09b6588d944d" />
 <br>
 <b>Figure 1.2: Netcat port scan revealing open ports</b>
 </div><br>
@@ -111,7 +111,7 @@ nmap -Pn 10.0.6.52 -p 7070
 ```
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/figure-1-3-nmap" />
+<img width="620" height="208" alt="image" src="https://github.com/user-attachments/assets/db0edbf5-dbc8-4532-8139-e3a97e40525b" />
 <br>
 <b>Figure 1.3: `nmap` scan results showing RealServer on port 7070</b>
 </div><br>
