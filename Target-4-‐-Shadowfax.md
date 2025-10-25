@@ -116,6 +116,7 @@ nmap -Pn 10.0.6.52 -p 7070
 <b>Figure 1.3: `nmap` scan results showing RealServer on port 7070</b>
 </div><br>
 
+<!--
 ## Vulnerability Detection
 
 Following the enumeration phase, investigation of the RealServer service on port 7070 revealed it was actually AnyDesk remote desktop application. To investigate further, an SSL tunnel was established to examine the service certificate (_Figure 2.1_):
@@ -369,3 +370,5 @@ This penetration test successfully demonstrated a complete compromise of the Sha
 4. Using Ubuntu kernel vulnerability for privilege escalation
 
 The target system's vulnerabilities stem from outdated software (AnyDesk with known CVE), unpatched kernel vulnerabilities, weak passwords, and insufficient network segmentation. Implementation of the recommendations in this report will significantly improve the security posture of the Shadowfax system and the broader Rivendell network.
+
+-->
