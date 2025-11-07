@@ -230,6 +230,7 @@ The exploit successfully triggered the buffer overflow, establishing a reverse s
 <b>Figure 3.6: Successful reverse shell as theoden user</b>
 </div><br>
 
+<!--
 ## Privilege Escalation
 
 With initial access established as the theoden user, privilege escalation was required to achieve root access. The Ubuntu kernel version was identified as vulnerable to the GameOverlay exploit (CVE-2023-2640/CVE-2023-32629).
