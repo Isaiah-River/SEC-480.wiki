@@ -116,7 +116,7 @@ nmap -Pn 10.0.6.52 -p 7070
 <b>Figure 1.3: `nmap` scan results showing RealServer on port 7070</b>
 </div><br>
 
-<!--
+
 ## Vulnerability Detection
 
 Following the enumeration phase, investigation of the RealServer service on port 7070 revealed it was actually AnyDesk remote desktop application. To investigate further, an SSL tunnel was established to examine the service certificate (_Figure 2.1_):
@@ -166,6 +166,11 @@ The initial system compromise was achieved through exploitation of the AnyDesk b
 
 ### Step 1: Connecting to `fw-rivendell`
 
+First two connections were established to `fw-rivendell` to run the exploits without the need for a reverse tunnel back to my attacking machine.
+
+```bash
+ssh elrond@10.0.5.250
+```
 
 ### Step 2: Exploit Preparation
 
