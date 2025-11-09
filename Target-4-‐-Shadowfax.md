@@ -230,7 +230,6 @@ The exploit successfully triggered the buffer overflow, establishing a reverse s
 <b>Figure 3.6: Successful reverse shell as theoden user</b>
 </div><br>
 
-<!--
 ## Privilege Escalation
 
 With initial access established as the theoden user, privilege escalation was required to achieve root access. The Ubuntu kernel version was identified as vulnerable to the GameOverlay exploit (CVE-2023-2640/CVE-2023-32629).
@@ -361,4 +360,3 @@ This penetration test successfully demonstrated a complete compromise of the Sha
 
 The target system's vulnerabilities stem from outdated software (AnyDesk with known CVE), unpatched kernel vulnerabilities, weak passwords, and insufficient network segmentation. Implementation of the recommendations in this report will significantly improve the security posture of the Shadowfax system and the broader Rivendell network.
 
--->
