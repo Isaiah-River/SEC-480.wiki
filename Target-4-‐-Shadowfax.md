@@ -237,15 +237,10 @@ With initial access established as the theoden user, privilege escalation was re
 
 ### Step 1: Exploit Download
 
-The GameOverlay exploit was obtained from the public repository and prepared for execution (_Figure 4.1_):
+The GameOverlay exploit was obtained from the public repository and prepared for execution.
 
 **Exploit Source**: https://github.com/g1vi/CVE-2023-2640-CVE-2023-32629
 
-<div align="center">
-<img src="https://github.com/user-attachments/assets/figure-4-1-exploit-prep" />
-<br>
-<b>Figure 4.1: GameOverlay exploit preparation</b>
-</div><br>
 
 ### Step 2: Privilege Escalation Execution
 
@@ -256,7 +251,7 @@ unshare -rm sh -c "mkdir l u w m && cp /u*/b*/p*3 l/;setcap cap_setuid+eip l/pyt
 ```
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/figure-4-2-priv-esc" />
+<img width="1184" height="141" alt="image" src="https://github.com/user-attachments/assets/c3c0286e-cd27-4874-8d62-72010811a9e6" />
 <br>
 <b>Figure 4.2: GameOverlay exploit execution resulting in root shell</b>
 </div><br>
@@ -274,7 +269,8 @@ pwd
 ```
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/figure-5-1-root-verify" />
+<img width="533" height="149" alt="image" src="https://github.com/user-attachments/assets/50761c12-34ea-41ba-b31c-d1ee4c0dffbe" />
+
 <br>
 <b>Figure 5.1: Root access verification</b>
 </div><br>
@@ -289,7 +285,7 @@ cat /etc/passwd
 ```
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/figure-5-2-hash-extract" />
+<img width="1176" height="200" alt="image" src="https://github.com/user-attachments/assets/20cbb343-7160-432c-b237-e433d804df64" />
 <br>
 <b>Figure 5.2: Password hash extraction from /etc/shadow and /etc/passwd</b>
 </div><br>
