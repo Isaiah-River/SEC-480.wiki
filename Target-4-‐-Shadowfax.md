@@ -126,7 +126,7 @@ openssl s_client -connect 127.0.0.1:9111
 ```
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/figure-2-1-anydesk-cert" />
+<img width="741" height="347" alt="image" src="https://github.com/user-attachments/assets/1e7e689c-e498-4170-ae3a-07a21d3e3f98" />
 <br>
 <b>Figure 2.1: OpenSSL connection revealing AnyDesk Client certificate</b>
 </div><br>
