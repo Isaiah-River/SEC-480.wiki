@@ -299,7 +299,8 @@ hashcat -m 1800 unshadow.txt rockyou.txt
 ```
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/figure-5-3-hashcat" />
+<img alt="image" src="https://github.com/user-attachments/assets/e3ba367a-20a3-4b56-9860-e969146331de" />
+
 <br>
 <b>Figure 5.3: Hashcat password cracking results</b>
 </div><br>
@@ -323,7 +324,7 @@ cat /home/theoden/user-flag.txt
 ```
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/figure-5-4-flags" />
+<img width="397" height="126" alt="image" src="https://github.com/user-attachments/assets/b33b6e53-1aba-4d20-9087-8338f5614dcb" />
 <br>
 <b>Figure 5.4: Root and user flag capture</b>
 </div><br>
