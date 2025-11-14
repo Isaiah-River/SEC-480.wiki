@@ -119,7 +119,7 @@ With root access achieved on Shadowfax, password hash extraction was performed t
 * `/etc/shadow` - Contains password hashes
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/password-files-shadowfax" />
+<img src="https://github.com/user-attachments/assets/f1e5013c-4b94-47ad-bcf7-39761b26d7a6" />
 <br>
 <b>Figure 1.1: Accessing password files on Shadowfax</b>
 </div><br>
@@ -133,12 +133,12 @@ theoden:$6$Nxnlv6l1tdFv3pQh$sLn2UBp.y0nQjx0bQ9mQkLj5ZkSjGfM2QpdnvRT9t26YVm/sZg/I
 ```
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/shadow-file-hashes" />
+<img src="https://github.com/user-attachments/assets/54d63c2c-b973-4851-ad83-9bd66095511e" />
 <br>
 <b>Figure 1.2: Extracted password hashes from /etc/shadow</b>
 </div><br>
 
-The contents of both files were exported to the attacking machine for offline processing (_Figure 1.3_):
+The contents of both files were exported to the attacking machine for offline processing
 
 ```bash
 # On Shadowfax (as root)
@@ -146,14 +146,7 @@ cat /etc/passwd > passwd.txt
 cat /etc/shadow > shadow.txt
 
 # Transfer to attacking machine
-# (via copy/paste or file transfer)
 ```
-
-<div align="center">
-<img src="https://github.com/user-attachments/assets/file-export-shadowfax" />
-<br>
-<b>Figure 1.3: Exporting password files from Shadowfax</b>
-</div><br>
 
 ## Password Cracking
 
