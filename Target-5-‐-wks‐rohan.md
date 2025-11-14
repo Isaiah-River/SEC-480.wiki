@@ -118,13 +118,8 @@ With root access achieved on Shadowfax, password hash extraction was performed t
 * `/etc/passwd` - Contains user account information
 * `/etc/shadow` - Contains password hashes
 
-<div align="center">
-<img src="https://github.com/user-attachments/assets/f1e5013c-4b94-47ad-bcf7-39761b26d7a6" />
-<br>
-<b>Figure 1.1: Accessing password files on Shadowfax</b>
-</div><br>
 
-The relevant password hashes for the `root` and `theoden` accounts were extracted (_Figure 1.2_):
+The relevant password hashes for the `root` and `theoden` accounts were extracted (_Figure 1.1_):
 
 ```
 root:$6$xTnm7s43IcmvPd2N$omxZ/pK9qLXTDz9lwihy1O5cTINRTDL60GNVloXDVtQgGBw5UkjkCCb3pIFtPaWhN7PdIfVcvdhVtKMDVP45x1:18269:0:99999:7:::
@@ -133,11 +128,10 @@ theoden:$6$Nxnlv6l1tdFv3pQh$sLn2UBp.y0nQjx0bQ9mQkLj5ZkSjGfM2QpdnvRT9t26YVm/sZg/I
 ```
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/54d63c2c-b973-4851-ad83-9bd66095511e" />
+<img src="https://github.com/user-attachments/assets/f1e5013c-4b94-47ad-bcf7-39761b26d7a6" />
 <br>
-<b>Figure 1.2: Extracted password hashes from /etc/shadow</b>
+<b>Figure 1.1: Accessing password files/hashes on Shadowfax</b>
 </div><br>
-
 The contents of both files were exported to the attacking machine for offline processing
 
 ```bash
@@ -157,7 +151,7 @@ unshadow passwd.txt shadow.txt > unshadowed.txt
 ```
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/unshadow-command" />
+<img src="https://github.com/user-attachments/assets/f7046ac4-585d-4142-a17e-805083e9d00f" />
 <br>
 <b>Figure 2.1: Creating unshadowed password file</b>
 </div><br>
@@ -170,30 +164,22 @@ root:$6$xTnm7s43IcmvPd2N$omxZ/pK9qLXTDz9lwihy1O5cTINRTDL60GNVloXDVtQgGBw5UkjkCCb
 theoden:$6$Nxnlv6l1tdFv3pQh$sLn2UBp.y0nQjx0bQ9mQkLj5ZkSjGfM2QpdnvRT9t26YVm/sZg/Iwdy6xGxG6HHXJ3Fpdy7r1UO5Kpw6w0LDu0:1001:1001::/home/theoden:/bin/bash
 ```
 
-HashCat was then utilized to perform offline password cracking against the extracted hashes (_Figure 2.2_):
+HashCat was then utilized to perform offline password cracking against the extracted hashes.
 
 ```bash
 hashcat -m 1800 unshadowed.txt /usr/share/wordlists/rockyou.txt
 ```
 
-The hash mode 1800 corresponds to sha512crypt $6$, which is the format used in `/etc/shadow` files.
-
-<div align="center">
-<img src="https://github.com/user-attachments/assets/hashcat-cracking-process" />
-<br>
-<b>Figure 2.2: HashCat password cracking in progress</b>
-</div><br>
-
-After approximately 2-30 minutes of processing time, HashCat successfully cracked the `theoden` account password (_Figure 2.3_):
+The hash mode 1800 corresponds to sha512crypt $6$, which is the format used in `/etc/shadow` files. After a good while of processing time, HashCat successfully cracked the `theoden` account password (_Figure 2.3_):
 
 **Cracked Credentials:**
 - Username: `theoden`
 - Password: `eowyn_rohan`
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/hashcat-success" />
+<img src="https://github.com/user-attachments/assets/54d63c2c-b973-4851-ad83-9bd66095511e" />
 <br>
-<b>Figure 2.3: Successfully cracked theoden password</b>
+<b>Figure 2.2: Successfully cracked theoden password</b>
 </div><br>
 
 The cracked password revealed a naming pattern that suggested a relationship to the Rohan system, providing a strong indicator that credential reuse might be successful for lateral movement.
@@ -207,7 +193,7 @@ nc -vz 10.0.6.205 1-65000 2>&1 | grep succeeded
 ```
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/rohan-port-scan" />
+<img src="https://github.com/user-attachments/assets/cd3bb09e-b30c-472d-a18d-0a6a4cef4da9" />
 <br>
 <b>Figure 3.1: Port scan results for Rohan target</b>
 </div><br>
