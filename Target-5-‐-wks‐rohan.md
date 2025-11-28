@@ -221,7 +221,7 @@ ssh theoden@10.0.6.205
 The connection was denied, indicating that the standard user account did not have SSH access configured.
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/ssh-theoden-failed" />
+<img src="https://github.com/user-attachments/assets/bfaace74-81e3-4526-8ee2-04619e9ea361" />
 <br>
 <b>Figure 4.1: Failed SSH attempt as theoden user</b>
 </div><br>
@@ -236,14 +236,15 @@ Given the Windows Active Directory environment (port 445) and the failed direct 
 * `admin-username`
 
 An authentication attempt was made using the administrative account naming pattern `theoden-adm` with the same password discovered from Shadowfax (_Figure 4.2_):
-
 ```bash
 ssh theoden-adm@10.0.6.205
 # Password: eowyn_rohan
 ```
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/ssh-theoden-adm-attempt" />
+<img src="https://github.com/user-attachments/assets/850fc972-ba96-4979-a76e-c2eef202c4cb" />
+<br>
+<img src="https://github.com/user-attachments/assets/12c077ad-3ba5-47e4-aa9c-1c86016e6782" />
 <br>
 <b>Figure 4.2: SSH authentication attempt as theoden-adm</b>
 </div><br>
@@ -256,39 +257,29 @@ This authentication was successful, demonstrating:
 The successful authentication provided full access to the Windows system via SSH with administrative privileges (_Figure 4.3_).
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/ssh-success-rohan" />
+<img src="https://github.com/user-attachments/assets/a5f2a9bc-6521-43e6-98df-94b3abc8882e" />
 <br>
-<b>Figure 4.3: Successful SSH session established as theoden-adm</b>
+<b>Figure 4.3: Successful administrative access established as theoden-adm</b>
 </div><br>
 
 ## Capturing User Flags
 
-With administrative access established through SSH, system flags were immediately accessible. The Windows PowerShell environment provided the necessary commands to navigate and capture flags (_Figure 5.1_):
-
-```powershell
-whoami
-# Output: wks-rohan\theoden-adm
-```
-
-<div align="center">
-<img src="https://github.com/user-attachments/assets/whoami-rohan" />
-<br>
-<b>Figure 5.1: User verification on Rohan</b>
-</div><br>
-
-### Root Flag Capture
+With administrative access established through SSH, system flags were immediately accessible.
 
 The root (administrator) flag was located in the standard administrator directory (_Figure 5.2_):
 
 ```powershell
+# Navigate to the administrative `theoden-adm` home directory
 cd C:\Users\theoden-adm
+
+# Read the root flag
 cat .\root-flag.txt
 ```
 
 **Root Flag**: `57b7679d-f1bb-4e73-99b8-f604ca66f56d`
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/root-flag-rohan" />
+<img src="https://github.com/user-attachments/assets/30399885-9124-4b36-b295-650b9873f4d6" />
 <br>
 <b>Figure 5.2: Root flag capture</b>
 </div><br>
@@ -298,14 +289,17 @@ cat .\root-flag.txt
 The user flag was located in the theoden user's home directory (_Figure 5.3_):
 
 ```powershell
-cd C:\Users
-cat .\theoden\user-flag.txt
+# Navigate to standard `theoden` account's home directory
+cd C:\Users\theoden
+
+# Read  the user flag
+cat .\user-flag.txt
 ```
 
 **User Flag**: `7bdaccea-74d9-417e-8efb-ffc1494d3604`
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/user-flag-rohan" />
+<img src="https://github.com/user-attachments/assets/3b76dd27-5311-4bdd-8bc8-3b6d9d5b4ba0" />
 <br>
 <b>Figure 5.3: User flag capture</b>
 </div><br>
