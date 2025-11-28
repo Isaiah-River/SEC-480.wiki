@@ -281,7 +281,7 @@ cat .\root-flag.txt
 <div align="center">
 <img src="https://github.com/user-attachments/assets/30399885-9124-4b36-b295-650b9873f4d6" />
 <br>
-<b>Figure 5.2: Root flag capture</b>
+<b>Figure 5.1: Root flag capture</b>
 </div><br>
 
 ### User Flag Capture
@@ -301,7 +301,7 @@ cat .\user-flag.txt
 <div align="center">
 <img src="https://github.com/user-attachments/assets/3b76dd27-5311-4bdd-8bc8-3b6d9d5b4ba0" />
 <br>
-<b>Figure 5.3: User flag capture</b>
+<b>Figure 5.2: User flag capture</b>
 </div><br>
 
 Both flags were successfully captured, demonstrating complete compromise of the Rohan system through lateral movement and credential reuse.
